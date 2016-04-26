@@ -37,3 +37,7 @@ Here is the logic we've built into our game so far(If you have a different logic
 
 ## Homework
 Please complete all work in the Codecademy Ruby course through Unit 3. 
+
+### Extra credit
+We've been logically working through the steps needed to make our Rock, Paper, Scissors game work properly.
+Can you come up with some of the steps on your own?
