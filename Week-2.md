@@ -20,7 +20,7 @@ As variables are concerned, we've already learned that you can store strings (li
 
 ```my_variable = ["cat", 14, true]```
 
-Going forward, our string for the computer's choice will only include the strings "rock", "paper", and "scissors", but this it's good to know that you can also store booleans and numbers inside and array. 
+Going forward, our string for the computer's choice will only include the strings "rock", "paper", and "scissors", but this it's good to know that you can also store booleans and numbers inside an array. 
 
 I also went over how to **access an object inside an array(This will be important to know going forward too)**. Remember how I defined it above as a list of objects ordered by integer. Without knowing how arrays work, it's logical to assume the first integer for cat is **1** followed by **2** for 14 and **3** for true, but as we learned in class that's now how arrays work. Rather the first number in ordering an array is 0. We will use ```my_variable``` above to demonstrate how this might work in a program. 
 
