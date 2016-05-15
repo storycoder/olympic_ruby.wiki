@@ -18,6 +18,6 @@ It's still needs work at this point. But so far it now asks a user his/her name,
 
 Specifically, we made three improvements to our code. First, we used a [Google search](https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=randomly%20access%20array%20ruby) and [Ruby-Docs](http://ruby-doc.org/core-2.2.0/Array.html#method-i-sample) to get the proper ```.sample``` method in order to randomly access the ```comp_choices``` array.
 
-Next we applied a series of ```if```, ```elsif``` conditional statement that ordered possible outcomes into an algorithm. 
+Next we applied a series of ```if```, ```elsif``` conditional statements that ordered possible outcomes into an algorithm. 
 
 Finally, we created a scoring system via the ```player_score``` and ```comp_score``` counter variables. Winners have 1 point added to their tally via ```comp_score += 1``` or ```player_score += 1``` code at the end the each elsif statement that determined a winner. 
